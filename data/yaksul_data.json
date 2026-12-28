@@ -1,1 +1,2103 @@
-
+{
+  "lastSynced": "2026.11.26",
+  "universities": [
+    {
+      "id": "eulji",
+      "name": "을지대학교",
+      "shortName": "을지대",
+      "years": [
+        "2027",
+        "2028"
+      ],
+      "examDate": "2026-10-16",
+      "examDatesAll": [
+        "2026-10-16",
+        "2026-10-17"
+      ],
+      "examDateDisplay": "10/16(금) ~ 10/17(토)",
+      "timing": "수능 전",
+      "quota2027": 251,
+      "quota2028": 251,
+      "quotaNote": "논술우수자 214명 + 사회기여및배려대상자 37명",
+      "method": "논술 80% + 교과 20%",
+      "essay100": false,
+      "hasMinScore": false,
+      "minScore": "없음",
+      "format": "국어 7문항 + 수학 7문항 (총 14문항, 문항당 10점)",
+      "duration": "70분",
+      "scope": "국어(언어와 매체, 독서, 문학), 수학(수학Ⅰ, 수학Ⅱ)",
+      "competition2027": null,
+      "isNew2027": false,
+      "isNew2028": false,
+      "changeNote2028": "2028학년도 시행계획 유지 (세부 일정 2027년 5월 요강 확정)",
+      "url": "https://admission.eulji.ac.kr/index.html?menuno=2750&bbsno=72890&boardno=545&ztag=rO0ABXQAMTxjYWxsIHR5cGU9ImJvYXJkIiBubz0iNTQ1IiBza2luPSJub3RpY2UiPjwvY2FsbD4%3D&siteno=195&act=view",
+      "competitionHistory": [
+        {
+          "year": "2026",
+          "rate": 17.45,
+          "quota": 251,
+          "applicants": 4381
+        },
+        {
+          "year": "2027",
+          "rate": 19.51,
+          "quota": 251,
+          "applicants": 4896
+        }
+      ],
+      "competitionNote": "",
+      "departments": [
+        {
+          "name": "간호학과(성남)",
+          "track": "보건의료",
+          "quota": 12,
+          "rate2027": 69.08
+        },
+        {
+          "name": "간호학과(의정부)",
+          "track": "보건의료",
+          "quota": 15,
+          "rate2027": 48.13
+        },
+        {
+          "name": "방사선학과",
+          "track": "보건의료",
+          "quota": 10,
+          "rate2027": 42.8
+        },
+        {
+          "name": "응급구조학과",
+          "track": "보건의료",
+          "quota": 5,
+          "rate2027": 29.4
+        },
+        {
+          "name": "물리치료학과",
+          "track": "보건의료",
+          "quota": 12,
+          "rate2027": 28.5
+        },
+        {
+          "name": "임상병리학과(성남)",
+          "track": "보건의료",
+          "quota": 12,
+          "rate2027": 21.75
+        },
+        {
+          "name": "임상병리학과(의정부)",
+          "track": "보건의료",
+          "quota": 11,
+          "rate2027": 16.91
+        },
+        {
+          "name": "치위생학과",
+          "track": "보건의료",
+          "quota": 8,
+          "rate2027": 15.75
+        },
+        {
+          "name": "의료경영학과",
+          "track": "인문",
+          "quota": 11,
+          "rate2027": 13.36
+        },
+        {
+          "name": "자연계열학부",
+          "track": "자연",
+          "quota": 35,
+          "rate2027": 11.29
+        },
+        {
+          "name": "인문사회계열학부",
+          "track": "인문",
+          "quota": 35,
+          "rate2027": 10.31
+        },
+        {
+          "name": "안경광학과",
+          "track": "보건의료",
+          "quota": 8,
+          "rate2027": 9.88
+        },
+        {
+          "name": "첨단학부",
+          "track": "자연",
+          "quota": 11,
+          "rate2027": 8.73
+        },
+        {
+          "name": "자유전공학부(의정부)",
+          "track": "자유전공",
+          "quota": 29,
+          "rate2027": 8.31
+        }
+      ],
+      "deptSourceLabel": "을지대 2027 논술우수자 최종경쟁률 (전 14개 모집단위)",
+      "deptSourceUrl": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio11190711.html"
+    },
+    {
+      "id": "sangmyung",
+      "name": "상명대학교",
+      "shortName": "상명대",
+      "years": [
+        "2027",
+        "2028"
+      ],
+      "examDate": "2026-10-30",
+      "examDatesAll": [
+        "2026-10-30",
+        "2026-10-31"
+      ],
+      "examDateDisplay": "인문 10/30(금) · 자연 10/31(토)",
+      "timing": "수능 전",
+      "quota2027": 98,
+      "quota2028": 98,
+      "quotaNote": "서울캠퍼스 논술전형",
+      "method": "논술 90% + 교과 10%",
+      "essay100": false,
+      "hasMinScore": false,
+      "minScore": "없음",
+      "format": "총 10문항 (인문 국8+수2 / 자연·애니메이션 국2+수8)",
+      "duration": "60분",
+      "scope": "국어(국어, 문학, 독서, 화작, 언매), 수학(수학Ⅰ, 수학Ⅱ)",
+      "competition2027": "68.12 : 1 (6,676명 지원)",
+      "isNew2027": false,
+      "isNew2028": false,
+      "changeNote2028": "2028학년도 시행계획 유지 (세부 일정 2027년 5월 요강 확정)",
+      "url": "https://admission.smu.ac.kr/_seoul/iphak/mojip.html?bbsid=seoul_mojib&ctg_cd=susi",
+      "competitionHistory": [
+        {
+          "year": "2025",
+          "rate": 71.61,
+          "quota": 101,
+          "applicants": 7233
+        },
+        {
+          "year": "2026",
+          "rate": 70.41,
+          "quota": 101,
+          "applicants": 7111
+        },
+        {
+          "year": "2027",
+          "rate": 68.12,
+          "quota": 98,
+          "applicants": 6676
+        }
+      ],
+      "competitionNote": "",
+      "departments": [
+        {
+          "name": "자유전공(이공계열)",
+          "track": "자연",
+          "quota": 9,
+          "rate2027": 95.44
+        },
+        {
+          "name": "자유전공(인문계열)",
+          "track": "인문",
+          "quota": 0,
+          "rate2027": 90.09
+        },
+        {
+          "name": "전기공학전공",
+          "track": "자연",
+          "quota": 0,
+          "rate2027": 89.67
+        },
+        {
+          "name": "생명공학전공",
+          "track": "자연",
+          "quota": 0,
+          "rate2027": 81.5
+        },
+        {
+          "name": "화공신소재전공",
+          "track": "자연",
+          "quota": 0,
+          "rate2027": 81.33
+        }
+      ],
+      "deptSourceLabel": "상명대 2027 논술 상위 주요 모집단위 (베리타스알파)",
+      "deptSourceUrl": "https://www.veritas-a.com/news/articleView.html?idxno=628911"
+    },
+    {
+      "id": "seokyeong",
+      "name": "서경대학교",
+      "shortName": "서경대",
+      "years": [
+        "2027",
+        "2028"
+      ],
+      "examDate": "2026-11-01",
+      "examDatesAll": [
+        "2026-11-01"
+      ],
+      "examDateDisplay": "11/01(일)",
+      "timing": "수능 전",
+      "quota2027": 214,
+      "quota2028": 254,
+      "quotaNote": "미래융합학부1·2, 자유전공학부, 아트앤테크놀로지학과",
+      "method": "논술 100%",
+      "essay100": true,
+      "hasMinScore": false,
+      "minScore": "없음",
+      "format": "계열 공통 국어 4문항 + 수학 4문항 (총 8문항, 문항당 10점)",
+      "duration": "60분",
+      "scope": "국어(문학, 독서), 수학(수학Ⅰ, 수학Ⅱ)",
+      "competition2027": null,
+      "isNew2027": false,
+      "isNew2028": false,
+      "changeNote2028": "2028학년도 논술 모집인원 +40명 확대 (214명 → 254명)",
+      "url": "https://go.skuniv.ac.kr/index.php?mid=rolling_admission_guide",
+      "competitionHistory": [
+        {
+          "year": "2026",
+          "rate": 13.98,
+          "quota": 204,
+          "applicants": 2852
+        },
+        {
+          "year": "2027",
+          "rate": 23.41,
+          "quota": 214,
+          "applicants": 5009
+        }
+      ],
+      "competitionNote": "2027학년도 논술 100% 전환",
+      "departments": [
+        {
+          "name": "자유전공학부",
+          "track": "공통",
+          "quota": 26,
+          "rate2027": 26.12
+        },
+        {
+          "name": "미래융합학부1",
+          "track": "공통",
+          "quota": 89,
+          "rate2027": 23.57
+        },
+        {
+          "name": "미래융합학부2",
+          "track": "공통",
+          "quota": 89,
+          "rate2027": 23.21
+        },
+        {
+          "name": "아트앤테크놀로지학과",
+          "track": "융합",
+          "quota": 10,
+          "rate2027": 16.6
+        }
+      ],
+      "deptSourceLabel": "서경대 2027 최종경쟁률 (전 4개 모집단위)",
+      "deptSourceUrl": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio10810661.html"
+    },
+    {
+      "id": "suwon",
+      "name": "수원대학교",
+      "shortName": "수원대",
+      "years": [
+        "2027",
+        "2028"
+      ],
+      "examDate": "2026-11-21",
+      "examDatesAll": [
+        "2026-11-21",
+        "2026-11-22"
+      ],
+      "examDateDisplay": "자연 11/21(토) · 인문 11/22(일)",
+      "timing": "수능 후",
+      "quota2027": 434,
+      "quota2028": 434,
+      "quotaNote": "교과논술전형 (모집규모 전국 2위)",
+      "method": "논술 80% + 교과 20%",
+      "essay100": false,
+      "hasMinScore": false,
+      "minScore": "없음",
+      "format": "총 15문항 (인문 국10+수5 / 자연 국5+수10, 문항당 10점)",
+      "duration": "80분",
+      "scope": "국어(독서, 문학), 수학(수학Ⅰ, 수학Ⅱ)",
+      "competition2027": null,
+      "isNew2027": false,
+      "isNew2028": false,
+      "changeNote2028": "2028학년도 시행계획 유지 (세부 일정 2027년 5월 요강 확정)",
+      "url": "https://ipsi.suwon.ac.kr/guide/susi",
+      "competitionHistory": [
+        {
+          "year": "2026",
+          "rate": 17.16,
+          "quota": 441,
+          "applicants": 7568
+        },
+        {
+          "year": "2027",
+          "rate": 20.45,
+          "quota": 434,
+          "applicants": 8876
+        }
+      ],
+      "competitionNote": "",
+      "departments": [
+        {
+          "name": "간호학과",
+          "track": "자연",
+          "quota": 25,
+          "rate2027": 55.2
+        },
+        {
+          "name": "인문사회융합대학",
+          "track": "인문",
+          "quota": 70,
+          "rate2027": 24.06
+        },
+        {
+          "name": "식품영양학과",
+          "track": "자연",
+          "quota": 5,
+          "rate2027": 23.8
+        },
+        {
+          "name": "경영공학대학",
+          "track": "인문",
+          "quota": 63,
+          "rate2027": 23.21
+        },
+        {
+          "name": "바이오공학과",
+          "track": "자연",
+          "quota": 8,
+          "rate2027": 21.13
+        },
+        {
+          "name": "아동가족복지학과",
+          "track": "인문",
+          "quota": 5,
+          "rate2027": 19.6
+        },
+        {
+          "name": "의류학과",
+          "track": "인문",
+          "quota": 5,
+          "rate2027": 18.6
+        },
+        {
+          "name": "전기전자공학부",
+          "track": "자연",
+          "quota": 50,
+          "rate2027": 18.48
+        },
+        {
+          "name": "기계공학부",
+          "track": "자연",
+          "quota": 15,
+          "rate2027": 17.2
+        },
+        {
+          "name": "소방재난공학과",
+          "track": "자연",
+          "quota": 5,
+          "rate2027": 17
+        },
+        {
+          "name": "반도체공학과",
+          "track": "자연",
+          "quota": 15,
+          "rate2027": 16.53
+        },
+        {
+          "name": "화학공학·신소재공학부",
+          "track": "자연",
+          "quota": 30,
+          "rate2027": 15.9
+        },
+        {
+          "name": "건축학과",
+          "track": "자연",
+          "quota": 14,
+          "rate2027": 15.14
+        },
+        {
+          "name": "건설환경에너지공학부",
+          "track": "자연",
+          "quota": 30,
+          "rate2027": 14.47
+        },
+        {
+          "name": "디지털콘텐츠(아트앤엔터테인먼트학부)",
+          "track": "인문",
+          "quota": 10,
+          "rate2027": 14.3
+        },
+        {
+          "name": "AI데이터과학부",
+          "track": "자연",
+          "quota": 32,
+          "rate2027": 14.03
+        },
+        {
+          "name": "지능형보안학부",
+          "track": "자연",
+          "quota": 12,
+          "rate2027": 13.08
+        },
+        {
+          "name": "컴퓨터공학부",
+          "track": "자연",
+          "quota": 32,
+          "rate2027": 12.09
+        },
+        {
+          "name": "도시부동산학과",
+          "track": "자연",
+          "quota": 8,
+          "rate2027": 12
+        }
+      ],
+      "deptSourceLabel": "수원대 2027 최종경쟁률 (전 19개 모집단위)",
+      "deptSourceUrl": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio10970461.html"
+    },
+    {
+      "id": "tukorea",
+      "name": "한국공학대학교",
+      "shortName": "한국공학대",
+      "years": [
+        "2027",
+        "2028"
+      ],
+      "examDate": "2026-11-22",
+      "examDatesAll": [
+        "2026-11-22"
+      ],
+      "examDateDisplay": "11/22(일)",
+      "timing": "수능 후",
+      "quota2027": 200,
+      "quota2028": 200,
+      "quotaNote": "논술우수자전형 (공학계열 중심)",
+      "method": "논술 80% + 교과 20%",
+      "essay100": false,
+      "hasMinScore": false,
+      "minScore": "없음",
+      "format": "수학 단독 9문항 (1~7번 각 10점, 8~9번 각 15점)",
+      "duration": "80분",
+      "scope": "수학(수학Ⅰ, 수학Ⅱ)",
+      "competition2027": null,
+      "isNew2027": false,
+      "isNew2028": false,
+      "changeNote2028": "2028학년도 시행계획 유지 (세부 일정 2027년 5월 요강 확정)",
+      "url": "https://iphak.tukorea.ac.kr/susi/guide.htm",
+      "competitionHistory": [
+        {
+          "year": "2026",
+          "rate": 12.18,
+          "quota": 280,
+          "applicants": 3410
+        },
+        {
+          "year": "2027",
+          "rate": 23.88,
+          "quota": 200,
+          "applicants": 4775
+        }
+      ],
+      "competitionNote": "",
+      "departments": [
+        {
+          "name": "IT반도체융합 자율전공",
+          "track": "공학",
+          "quota": 26,
+          "rate2027": 29.73
+        },
+        {
+          "name": "자유전공학부",
+          "track": "자유전공",
+          "quota": 70,
+          "rate2027": 24.27
+        },
+        {
+          "name": "스마트기계융합 자율전공",
+          "track": "공학",
+          "quota": 33,
+          "rate2027": 23.48
+        },
+        {
+          "name": "AI융합 자율전공",
+          "track": "공학",
+          "quota": 31,
+          "rate2027": 23.1
+        },
+        {
+          "name": "첨단융합 자율전공",
+          "track": "공학",
+          "quota": 25,
+          "rate2027": 22.4
+        },
+        {
+          "name": "경영학부 경영 자율전공",
+          "track": "경영",
+          "quota": 15,
+          "rate2027": 16.73
+        }
+      ],
+      "deptSourceLabel": "한국공학대 2027 최종경쟁률 (전 6개 모집단위)",
+      "deptSourceUrl": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio30170741.html"
+    },
+    {
+      "id": "sahmyook",
+      "name": "삼육대학교",
+      "shortName": "삼육대",
+      "years": [
+        "2027",
+        "2028"
+      ],
+      "examDate": "2026-11-23",
+      "examDatesAll": [
+        "2026-11-23",
+        "2026-11-24"
+      ],
+      "examDateDisplay": "11/23(월) ~ 11/24(화)",
+      "timing": "수능 후",
+      "quota2027": 277,
+      "quota2028": 277,
+      "quotaNote": "논술우수자전형 (약학과 선발 포함)",
+      "method": "논술 100%",
+      "essay100": true,
+      "hasMinScore": true,
+      "minScore": "일반: 국수영탐(1) 중 1개 3등급 / 약학: 국수(미/기)영과(1) 3합 5",
+      "format": "인문(국8+수5)·자연(국5+수8) 총 13문항 / 약학(수학 8문항)",
+      "duration": "80분",
+      "scope": "국어(화작, 문학, 독서, 문법), 수학(수학Ⅰ·Ⅱ / 약학 미적분 포함)",
+      "competition2027": null,
+      "isNew2027": false,
+      "isNew2028": false,
+      "changeNote2028": "2028학년도 시행계획 유지 (세부 일정 2027년 5월 요강 확정)",
+      "url": "https://ipsi.syu.ac.kr/2016_syu/pages/index.asp?p=8&mj=01",
+      "competitionHistory": [
+        {
+          "year": "2026",
+          "rate": 51.71,
+          "quota": 154,
+          "applicants": 7963
+        },
+        {
+          "year": "2027",
+          "rate": 46.84,
+          "quota": 277,
+          "applicants": 12976
+        }
+      ],
+      "competitionNote": "2027학년도 모집인원 대폭 확대(154→277명)",
+      "departments": [
+        {
+          "name": "약학과",
+          "track": "의약",
+          "quota": 5,
+          "rate2027": 563.4
+        },
+        {
+          "name": "간호학과",
+          "track": "자연",
+          "quota": 12,
+          "rate2027": 130.58
+        },
+        {
+          "name": "물리치료학과",
+          "track": "자연",
+          "quota": 6,
+          "rate2027": 83.67
+        },
+        {
+          "name": "경영학과",
+          "track": "인문",
+          "quota": 17,
+          "rate2027": 47.24
+        },
+        {
+          "name": "창의융합자유전공학부",
+          "track": "자유전공",
+          "quota": 33,
+          "rate2027": 39.52
+        },
+        {
+          "name": "사회복지학과",
+          "track": "인문",
+          "quota": 6,
+          "rate2027": 35.5
+        },
+        {
+          "name": "상담심리학과",
+          "track": "인문",
+          "quota": 8,
+          "rate2027": 34.13
+        },
+        {
+          "name": "영어영문학과",
+          "track": "인문",
+          "quota": 12,
+          "rate2027": 31.92
+        },
+        {
+          "name": "미래융합자유전공학부",
+          "track": "자유전공",
+          "quota": 50,
+          "rate2027": 31.48
+        },
+        {
+          "name": "건축학과(5년제)",
+          "track": "자연",
+          "quota": 10,
+          "rate2027": 31.4
+        },
+        {
+          "name": "글로벌한국학과",
+          "track": "인문",
+          "quota": 8,
+          "rate2027": 31.38
+        },
+        {
+          "name": "항공관광외국어학부",
+          "track": "인문",
+          "quota": 8,
+          "rate2027": 30.75
+        },
+        {
+          "name": "인공지능융합학부",
+          "track": "자연",
+          "quota": 18,
+          "rate2027": 30.39
+        },
+        {
+          "name": "유아교육과",
+          "track": "인문",
+          "quota": 6,
+          "rate2027": 29.33
+        },
+        {
+          "name": "바이오융합공학과",
+          "track": "자연",
+          "quota": 6,
+          "rate2027": 28.83
+        },
+        {
+          "name": "데이터클라우드공학과",
+          "track": "자연",
+          "quota": 6,
+          "rate2027": 28.83
+        },
+        {
+          "name": "화학생명과학과",
+          "track": "자연",
+          "quota": 17,
+          "rate2027": 27.94
+        },
+        {
+          "name": "컴퓨터공학부",
+          "track": "자연",
+          "quota": 13,
+          "rate2027": 27.77
+        },
+        {
+          "name": "보건관리학과",
+          "track": "자연",
+          "quota": 6,
+          "rate2027": 26.17
+        },
+        {
+          "name": "식품영양학과",
+          "track": "자연",
+          "quota": 9,
+          "rate2027": 25.44
+        },
+        {
+          "name": "동물자원과학과",
+          "track": "자연",
+          "quota": 6,
+          "rate2027": 24.67
+        },
+        {
+          "name": "환경디자인원예학과",
+          "track": "자연",
+          "quota": 15,
+          "rate2027": 19.33
+        }
+      ],
+      "deptSourceLabel": "삼육대 2027 최종경쟁률 (전 22개 모집단위)",
+      "deptSourceUrl": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio10760741.html"
+    },
+    {
+      "id": "koreatech",
+      "name": "한국기술교육대학교",
+      "shortName": "한국기술교육대",
+      "years": [
+        "2027",
+        "2028"
+      ],
+      "examDate": "2026-11-25",
+      "examDatesAll": [
+        "2026-11-25"
+      ],
+      "examDateDisplay": "11/25(수)",
+      "timing": "수능 후",
+      "quota2027": 150,
+      "quota2028": 150,
+      "quotaNote": "공학/ICT계열(수리) · 사회계열(언어)",
+      "method": "논술 100%",
+      "essay100": true,
+      "hasMinScore": false,
+      "minScore": "없음",
+      "format": "공학/ICT 수리논술 · 사회 자료제시형 언어논술 (각 10문항 내외)",
+      "duration": "80분",
+      "scope": "공학/ICT(수학Ⅰ, 수학Ⅱ), 사회(국어, 사회)",
+      "competition2027": "28.99 : 1",
+      "isNew2027": false,
+      "isNew2028": false,
+      "changeNote2028": "2028학년도 시행계획 유지 (세부 일정 2027년 5월 요강 확정)",
+      "url": "https://www.koreatech.ac.kr/menu.es?mid=a40101010100",
+      "competitionHistory": [
+        {
+          "year": "2026",
+          "rate": 17.91,
+          "quota": 150,
+          "applicants": 2686
+        },
+        {
+          "year": "2027",
+          "rate": 28.99,
+          "quota": 150,
+          "applicants": 4349
+        }
+      ],
+      "competitionNote": "",
+      "departments": [
+        {
+          "name": "전자공학전공",
+          "track": "ICT융합",
+          "quota": 5,
+          "rate2027": 45,
+          "rate2026": 19.5
+        },
+        {
+          "name": "전기공학전공",
+          "track": "ICT융합",
+          "quota": 4,
+          "rate2027": 40,
+          "rate2026": 17.6
+        },
+        {
+          "name": "기계공학부",
+          "track": "공학융합",
+          "quota": 19,
+          "rate2027": 39.47,
+          "rate2026": 21.56
+        },
+        {
+          "name": "메카트로닉스공학부",
+          "track": "공학융합",
+          "quota": 17,
+          "rate2027": 37,
+          "rate2026": 23
+        },
+        {
+          "name": "공학융합자율전공",
+          "track": "공학융합",
+          "quota": 12,
+          "rate2027": 35.75,
+          "rate2026": 20.17
+        },
+        {
+          "name": "에너지신소재공학전공",
+          "track": "공학융합",
+          "quota": 5,
+          "rate2027": 33.2,
+          "rate2026": 19
+        },
+        {
+          "name": "화학생명공학전공",
+          "track": "공학융합",
+          "quota": 5,
+          "rate2027": 30.2,
+          "rate2026": 20.6
+        },
+        {
+          "name": "ICT융합자율전공",
+          "track": "ICT융합",
+          "quota": 7,
+          "rate2027": 27.43,
+          "rate2026": 16.86
+        },
+        {
+          "name": "건축공학과",
+          "track": "공학융합",
+          "quota": 9,
+          "rate2027": 25.44,
+          "rate2026": 17.78
+        },
+        {
+          "name": "AI·소프트웨어전공",
+          "track": "ICT융합",
+          "quota": 16,
+          "rate2027": 24.31,
+          "rate2026": 19
+        },
+        {
+          "name": "디자인공학과",
+          "track": "공학융합",
+          "quota": 9,
+          "rate2027": 23.89,
+          "rate2026": 15.89
+        },
+        {
+          "name": "AI정보통신공학전공",
+          "track": "ICT융합",
+          "quota": 6,
+          "rate2027": 23.33,
+          "rate2026": 17.33
+        },
+        {
+          "name": "컴퓨터공학전공",
+          "track": "ICT융합",
+          "quota": 7,
+          "rate2027": 22.14,
+          "rate2026": 17.43
+        },
+        {
+          "name": "융합경영전공",
+          "track": "사회융합",
+          "quota": 9,
+          "rate2027": 18.44,
+          "rate2026": 11.25
+        },
+        {
+          "name": "데이터경영전공",
+          "track": "사회융합",
+          "quota": 8,
+          "rate2027": 18.25,
+          "rate2026": 11.13
+        },
+        {
+          "name": "사회융합자율전공",
+          "track": "사회융합",
+          "quota": 8,
+          "rate2027": 18.13,
+          "rate2026": 11.25
+        },
+        {
+          "name": "고용서비스정책학과",
+          "track": "사회융합",
+          "quota": 4,
+          "rate2027": 15.5,
+          "rate2026": 9.5
+        }
+      ],
+      "deptSourceLabel": "한국기술교육대 2027·2026 최종경쟁률 (전 17개 모집단위)",
+      "deptSourceUrl": "https://www.jinhak.com/jh/high3/univ-entrance-info/ipsi-analysis/ipsi-strategy/100000795"
+    },
+    {
+      "id": "kangnam",
+      "name": "강남대학교",
+      "shortName": "강남대",
+      "years": [
+        "2027",
+        "2028"
+      ],
+      "examDate": "2026-11-28",
+      "examDatesAll": [
+        "2026-11-28"
+      ],
+      "examDateDisplay": "11/28(토)",
+      "timing": "수능 후",
+      "quota2027": 309,
+      "quota2028": 309,
+      "quotaNote": "인문사회·공학·자유전공학부 전반 선발",
+      "method": "논술 80% + 교과 20%",
+      "essay100": false,
+      "hasMinScore": false,
+      "minScore": "없음",
+      "format": "총 10문항 (인문 국8+수2 / 공학 국3+수7 / 자유전공 국5+수5)",
+      "duration": "모집요강 확인",
+      "scope": "국어(문학, 독서), 수학(수학Ⅰ, 수학Ⅱ)",
+      "competition2027": null,
+      "isNew2027": false,
+      "isNew2028": false,
+      "changeNote2028": "2028학년도 시행계획 유지 (세부 일정 2027년 5월 요강 확정)",
+      "url": "https://admission.kangnam.ac.kr/iphak/jaryo.htm?bbsid=data_prev_year&ctg_cd=",
+      "competitionHistory": [
+        {
+          "year": "2026",
+          "rate": 8.53,
+          "quota": 359,
+          "applicants": 3061
+        },
+        {
+          "year": "2027",
+          "rate": 11.02,
+          "quota": 309,
+          "applicants": 3404
+        }
+      ],
+      "competitionNote": "",
+      "departments": [],
+      "deptSourceLabel": "",
+      "deptSourceUrl": ""
+    },
+    {
+      "id": "dongduk",
+      "name": "동덕여자대학교",
+      "shortName": "동덕여대",
+      "years": [
+        "2027",
+        "2028"
+      ],
+      "examDate": "2026-11-28",
+      "examDatesAll": [
+        "2026-11-28"
+      ],
+      "examDateDisplay": "11/28(토)",
+      "timing": "수능 후",
+      "quota2027": 266,
+      "quota2028": 266,
+      "quotaNote": "2027학년도 서술형 → 약술형 전면 개편 첫 해",
+      "method": "논술 100%",
+      "essay100": true,
+      "hasMinScore": true,
+      "minScore": "전 모집단위 국수영탐(1) 중 2개 합 6 이내",
+      "format": "총 8문항 (인문사회 국6+수2 / 자연 국2+수6)",
+      "duration": "60분",
+      "scope": "국어(국어, 문학, 독서, 화작, 언매), 수학(수학, 수학Ⅰ, 수학Ⅱ)",
+      "competition2027": "13.35 : 1 (3,552명 지원 · 전년 대비 +30%)",
+      "isNew2027": true,
+      "isNew2028": false,
+      "changeNote2028": "2027학년도 약술형 첫 전환 후 2028학년도 유지",
+      "url": "https://ipsi.dongduk.ac.kr/ipsi/contents/nontime-viewer.do?gotoMenuNo=nontime-viewer",
+      "competitionHistory": [
+        {
+          "year": "2026",
+          "rate": 11.93,
+          "quota": 229,
+          "applicants": 2733
+        },
+        {
+          "year": "2027",
+          "rate": 13.35,
+          "quota": 266,
+          "applicants": 3552
+        }
+      ],
+      "competitionNote": "2027학년도 약술형 첫 전환",
+      "departments": [],
+      "deptSourceLabel": "",
+      "deptSourceUrl": ""
+    },
+    {
+      "id": "shinhan",
+      "name": "신한대학교",
+      "shortName": "신한대",
+      "years": [
+        "2027",
+        "2028"
+      ],
+      "examDate": "2026-11-29",
+      "examDatesAll": [
+        "2026-11-29"
+      ],
+      "examDateDisplay": "11/29(일)",
+      "timing": "수능 후",
+      "quota2027": 186,
+      "quota2028": 186,
+      "quotaNote": "2027학년도 전 계열 공통 14문항으로 변경",
+      "method": "논술 90% + 교과 10%",
+      "essay100": false,
+      "hasMinScore": false,
+      "minScore": "없음",
+      "format": "전 계열 공통 국어 7문항 + 수학 7문항 (총 14문항, 10~15점 차등)",
+      "duration": "모집요강 확인",
+      "scope": "국어(문학, 독서), 수학(수학Ⅰ, 수학Ⅱ)",
+      "competition2027": null,
+      "isNew2027": false,
+      "isNew2028": false,
+      "changeNote2028": "2028학년도 시행계획 유지 (세부 일정 2027년 5월 요강 확정)",
+      "url": "https://ipsi.shinhan.ac.kr/gomenucontroll.do?menuNO=10120200",
+      "competitionHistory": [
+        {
+          "year": "2026",
+          "rate": 15.32,
+          "quota": 166,
+          "applicants": 2543
+        },
+        {
+          "year": "2027",
+          "rate": 17.03,
+          "quota": 186,
+          "applicants": 3168
+        }
+      ],
+      "competitionNote": "",
+      "departments": [
+        {
+          "name": "간호학과",
+          "track": "보건",
+          "quota": 17,
+          "rate2027": 44.24
+        },
+        {
+          "name": "방사선학과",
+          "track": "보건",
+          "quota": 12,
+          "rate2027": 42.42
+        },
+        {
+          "name": "임상병리학과",
+          "track": "보건",
+          "quota": 12,
+          "rate2027": 21.5
+        },
+        {
+          "name": "치위생학과",
+          "track": "보건",
+          "quota": 10,
+          "rate2027": 16.8
+        },
+        {
+          "name": "경영대학(자율전공)",
+          "track": "인문",
+          "quota": 35,
+          "rate2027": 12.74
+        },
+        {
+          "name": "사회과학대학(자율전공)",
+          "track": "인문",
+          "quota": 40,
+          "rate2027": 12.03
+        },
+        {
+          "name": "소프트웨어융합학과",
+          "track": "공학",
+          "quota": 10,
+          "rate2027": 10.8
+        },
+        {
+          "name": "전자공학과",
+          "track": "공학",
+          "quota": 10,
+          "rate2027": 10.1
+        },
+        {
+          "name": "기계공학과",
+          "track": "공학",
+          "quota": 10,
+          "rate2027": 9.7
+        },
+        {
+          "name": "미래자동차공학과",
+          "track": "공학",
+          "quota": 10,
+          "rate2027": 8.6
+        },
+        {
+          "name": "첨단소재공학과",
+          "track": "공학",
+          "quota": 10,
+          "rate2027": 8.3
+        },
+        {
+          "name": "기후환경·에너지공학과",
+          "track": "공학",
+          "quota": 10,
+          "rate2027": 7.9
+        }
+      ],
+      "deptSourceLabel": "신한대 2027 최종경쟁률 (전 12개 모집단위)",
+      "deptSourceUrl": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio11870871.html"
+    },
+    {
+      "id": "gachon",
+      "name": "가천대학교",
+      "shortName": "가천대",
+      "years": [
+        "2027",
+        "2028"
+      ],
+      "examDate": "2026-11-29",
+      "examDatesAll": [
+        "2026-11-29",
+        "2026-11-30",
+        "2026-12-01"
+      ],
+      "examDateDisplay": "의약학 11/29(일) · 인문/간호/바이오 11/30(월) · 자연 12/01(화)",
+      "timing": "수능 후",
+      "quota2027": 1036,
+      "quota2028": 1036,
+      "quotaNote": "전국 논술 최대 규모 · 2027 한의예·약학 논술 신설",
+      "method": "논술 100%",
+      "essay100": true,
+      "hasMinScore": true,
+      "minScore": "인문·자연: 1개 3등급 / 바이오로직스: 2합 5 / 의예: 3개 1등급 / 한의예: 2개 1등급 / 약학: 3합 5",
+      "format": "인문(국8+수5)·자연(국5+수8) 총 13문항 / 의약학(수학 8문항)",
+      "duration": "80분",
+      "scope": "국어(1학년 국어, 문학, 독서, 화법, 작문, 문법), 수학(수학Ⅰ·Ⅱ / 의약학 미적분 포함)",
+      "competition2027": "45.20 : 1 (46,828명 지원)",
+      "isNew2027": false,
+      "isNew2028": false,
+      "changeNote2028": "2028학년도 약술형 대표 최대 규모 유지",
+      "url": "https://admission.gachon.ac.kr/upload/BBS0021/20260522154511HBZYTW.PDF",
+      "competitionHistory": [
+        {
+          "year": "2026",
+          "rate": 41.57,
+          "quota": 1009,
+          "applicants": 41942
+        },
+        {
+          "year": "2027",
+          "rate": 45.2,
+          "quota": 1036,
+          "applicants": 46828
+        }
+      ],
+      "competitionNote": "2027학년도 한의예·약학 논술 신설",
+      "departments": [
+        {
+          "name": "의예과",
+          "track": "자연",
+          "quota": 6,
+          "rate2027": 462.83
+        },
+        {
+          "name": "약학과",
+          "track": "자연",
+          "quota": 6,
+          "rate2027": 346.83
+        },
+        {
+          "name": "한의예과",
+          "track": "자연",
+          "quota": 7,
+          "rate2027": 256.29
+        },
+        {
+          "name": "미디어커뮤니케이션학과",
+          "track": "인문",
+          "quota": 8,
+          "rate2027": 90
+        },
+        {
+          "name": "경영학과",
+          "track": "인문",
+          "quota": 40,
+          "rate2027": 74.43
+        },
+        {
+          "name": "방사선학과",
+          "track": "자연",
+          "quota": 9,
+          "rate2027": 70
+        },
+        {
+          "name": "심리학과",
+          "track": "인문",
+          "quota": 10,
+          "rate2027": 62.4
+        },
+        {
+          "name": "물리치료학과",
+          "track": "자연",
+          "quota": 9,
+          "rate2027": 52.22
+        },
+        {
+          "name": "간호학과",
+          "track": "자연",
+          "quota": 77,
+          "rate2027": 51.36
+        },
+        {
+          "name": "경제학과",
+          "track": "인문",
+          "quota": 15,
+          "rate2027": 51.27
+        },
+        {
+          "name": "사회복지학과",
+          "track": "인문",
+          "quota": 12,
+          "rate2027": 49.17
+        },
+        {
+          "name": "패션산업학과",
+          "track": "인문",
+          "quota": 12,
+          "rate2027": 47.67
+        },
+        {
+          "name": "관광경영학과",
+          "track": "인문",
+          "quota": 14,
+          "rate2027": 47.57
+        },
+        {
+          "name": "AI인문대학",
+          "track": "인문",
+          "quota": 73,
+          "rate2027": 46.58
+        },
+        {
+          "name": "회계세무학과",
+          "track": "인문",
+          "quota": 16,
+          "rate2027": 46.44
+        },
+        {
+          "name": "의료산업경영학과",
+          "track": "인문",
+          "quota": 13,
+          "rate2027": 45.15
+        },
+        {
+          "name": "응용통계학과",
+          "track": "인문",
+          "quota": 13,
+          "rate2027": 43.92
+        },
+        {
+          "name": "법과대학",
+          "track": "인문",
+          "quota": 46,
+          "rate2027": 42.67
+        },
+        {
+          "name": "유아교육학과",
+          "track": "인문",
+          "quota": 15,
+          "rate2027": 41.07
+        },
+        {
+          "name": "응급구조학과",
+          "track": "자연",
+          "quota": 6,
+          "rate2027": 40.17
+        },
+        {
+          "name": "건축학부",
+          "track": "자연",
+          "quota": 20,
+          "rate2027": 38.5
+        },
+        {
+          "name": "전기공학과",
+          "track": "자연",
+          "quota": 20,
+          "rate2027": 38.15
+        },
+        {
+          "name": "반도체대학",
+          "track": "자연",
+          "quota": 73,
+          "rate2027": 38.08
+        },
+        {
+          "name": "생명과학과",
+          "track": "자연",
+          "quota": 15,
+          "rate2027": 37.27
+        },
+        {
+          "name": "신소재공학과",
+          "track": "자연",
+          "quota": 14,
+          "rate2027": 37.14
+        },
+        {
+          "name": "기계공학부",
+          "track": "자연",
+          "quota": 56,
+          "rate2027": 36.18
+        },
+        {
+          "name": "시스템반도체학과",
+          "track": "자연",
+          "quota": 16,
+          "rate2027": 33.31
+        },
+        {
+          "name": "인공지능학과",
+          "track": "자연",
+          "quota": 46,
+          "rate2027": 31.43
+        },
+        {
+          "name": "화공생명배터리공학부",
+          "track": "자연",
+          "quota": 59,
+          "rate2027": 30.93
+        },
+        {
+          "name": "금융·빅데이터학부",
+          "track": "자연",
+          "quota": 26,
+          "rate2027": 30.69
+        },
+        {
+          "name": "운동재활학과",
+          "track": "자연",
+          "quota": 13,
+          "rate2027": 30.54
+        },
+        {
+          "name": "바이오로직스학과",
+          "track": "자연",
+          "quota": 29,
+          "rate2027": 30.17
+        },
+        {
+          "name": "치위생학과",
+          "track": "자연",
+          "quota": 9,
+          "rate2027": 29.78
+        },
+        {
+          "name": "도시계획·조경학부",
+          "track": "자연",
+          "quota": 21,
+          "rate2027": 29.48
+        },
+        {
+          "name": "식품생명공학과",
+          "track": "자연",
+          "quota": 14,
+          "rate2027": 29.43
+        },
+        {
+          "name": "반도체물리학과",
+          "track": "자연",
+          "quota": 13,
+          "rate2027": 29.23
+        },
+        {
+          "name": "컴퓨터공학과",
+          "track": "자연",
+          "quota": 31,
+          "rate2027": 29
+        },
+        {
+          "name": "인공지능시스템학과",
+          "track": "자연",
+          "quota": 18,
+          "rate2027": 28.61
+        },
+        {
+          "name": "바이오나노학과",
+          "track": "자연",
+          "quota": 14,
+          "rate2027": 28.14
+        },
+        {
+          "name": "식품영양학과",
+          "track": "자연",
+          "quota": 12,
+          "rate2027": 28.08
+        },
+        {
+          "name": "스마트팩토리학과",
+          "track": "자연",
+          "quota": 18,
+          "rate2027": 27.94
+        },
+        {
+          "name": "건축공학과",
+          "track": "자연",
+          "quota": 14,
+          "rate2027": 27.5
+        },
+        {
+          "name": "의공학과",
+          "track": "자연",
+          "quota": 14,
+          "rate2027": 27.43
+        },
+        {
+          "name": "스마트시티학과",
+          "track": "자연",
+          "quota": 18,
+          "rate2027": 26.83
+        },
+        {
+          "name": "정보보호학과",
+          "track": "자연",
+          "quota": 18,
+          "rate2027": 26.78
+        },
+        {
+          "name": "화학과",
+          "track": "자연",
+          "quota": 14,
+          "rate2027": 26.43
+        },
+        {
+          "name": "건설환경공학과",
+          "track": "자연",
+          "quota": 14,
+          "rate2027": 25.64
+        }
+      ],
+      "deptSourceLabel": "가천대 2027 최종경쟁률 (전 47개 모집단위)",
+      "deptSourceUrl": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio10190711.html"
+    },
+    {
+      "id": "hanshin",
+      "name": "한신대학교",
+      "shortName": "한신대",
+      "years": [
+        "2027",
+        "2028"
+      ],
+      "examDate": "2026-12-05",
+      "examDatesAll": [
+        "2026-12-05"
+      ],
+      "examDateDisplay": "12/05(토)",
+      "timing": "수능 후",
+      "quota2027": 231,
+      "quota2028": 253,
+      "quotaNote": "논술전형 (노트 형식 답안지)",
+      "method": "논술 80% + 교과 20%",
+      "essay100": false,
+      "hasMinScore": false,
+      "minScore": "없음",
+      "format": "총 15문항 (인문 국10+수5 / 자연 국5+수10, 문항당 8점)",
+      "duration": "80분",
+      "scope": "국어(문학, 독서), 수학(수학Ⅰ, 수학Ⅱ)",
+      "competition2027": null,
+      "isNew2027": false,
+      "isNew2028": false,
+      "changeNote2028": "2028학년도 논술 모집인원 +22명 확대 (231명 → 253명)",
+      "url": "https://ent.hs.ac.kr/",
+      "competitionHistory": [
+        {
+          "year": "2026",
+          "rate": 5.89,
+          "quota": 261,
+          "applicants": 1537
+        },
+        {
+          "year": "2027",
+          "rate": 7.58,
+          "quota": 231,
+          "applicants": 1752
+        }
+      ],
+      "competitionNote": "",
+      "departments": [
+        {
+          "name": "자유전공학부",
+          "track": "인문",
+          "quota": 30,
+          "rate2027": 11.13
+        },
+        {
+          "name": "경영학",
+          "track": "인문",
+          "quota": 10,
+          "rate2027": 11.1
+        },
+        {
+          "name": "미디어영상광고홍보학",
+          "track": "인문",
+          "quota": 8,
+          "rate2027": 10.38
+        },
+        {
+          "name": "AI시스템반도체학",
+          "track": "자연",
+          "quota": 10,
+          "rate2027": 9.7
+        },
+        {
+          "name": "사회복지학",
+          "track": "인문",
+          "quota": 5,
+          "rate2027": 9.4
+        },
+        {
+          "name": "사회학",
+          "track": "인문",
+          "quota": 6,
+          "rate2027": 8.83
+        },
+        {
+          "name": "심리·아동학",
+          "track": "인문",
+          "quota": 6,
+          "rate2027": 8.33
+        },
+        {
+          "name": "AI·SW학",
+          "track": "자연",
+          "quota": 50,
+          "rate2027": 7.6
+        },
+        {
+          "name": "경제금융학",
+          "track": "인문",
+          "quota": 12,
+          "rate2027": 7.33
+        },
+        {
+          "name": "문예창작학",
+          "track": "인문",
+          "quota": 6,
+          "rate2027": 7
+        },
+        {
+          "name": "공공인재빅데이터융합학",
+          "track": "인문",
+          "quota": 7,
+          "rate2027": 6.43
+        },
+        {
+          "name": "재활상담학",
+          "track": "인문",
+          "quota": 5,
+          "rate2027": 6.2
+        },
+        {
+          "name": "일본학",
+          "track": "인문",
+          "quota": 6,
+          "rate2027": 6.17
+        },
+        {
+          "name": "빅데이터융합학",
+          "track": "자연",
+          "quota": 10,
+          "rate2027": 6.1
+        },
+        {
+          "name": "동아시아통상학",
+          "track": "인문",
+          "quota": 8,
+          "rate2027": 5.5
+        },
+        {
+          "name": "국제관계학",
+          "track": "인문",
+          "quota": 7,
+          "rate2027": 5.43
+        },
+        {
+          "name": "금융공학",
+          "track": "자연",
+          "quota": 10,
+          "rate2027": 5.4
+        },
+        {
+          "name": "중국어문화콘텐츠학",
+          "track": "인문",
+          "quota": 6,
+          "rate2027": 5.17
+        },
+        {
+          "name": "한국어문학",
+          "track": "인문",
+          "quota": 6,
+          "rate2027": 4.5
+        },
+        {
+          "name": "독일어문화학",
+          "track": "인문",
+          "quota": 6,
+          "rate2027": 4.5
+        },
+        {
+          "name": "영미문화학",
+          "track": "인문",
+          "quota": 6,
+          "rate2027": 4.33
+        },
+        {
+          "name": "철학",
+          "track": "인문",
+          "quota": 5,
+          "rate2027": 4.2
+        },
+        {
+          "name": "한국사학",
+          "track": "인문",
+          "quota": 6,
+          "rate2027": 4.17
+        }
+      ],
+      "deptSourceLabel": "한신대 2027 최종경쟁률 (전 23개 모집단위)",
+      "deptSourceUrl": "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio11630451.html"
+    },
+    {
+      "id": "kookmin",
+      "name": "국민대학교",
+      "shortName": "국민대",
+      "years": [
+        "2027",
+        "2028"
+      ],
+      "examDate": "2026-12-05",
+      "examDatesAll": [
+        "2026-12-05",
+        "2026-12-06"
+      ],
+      "examDateDisplay": "인문 12/05(토) · 자연 12/06(일)",
+      "timing": "수능 후",
+      "quota2027": 205,
+      "quota2028": 236,
+      "quotaNote": "약술형 논술 2년차 (전국 논술 경쟁률 2위)",
+      "method": "논술 100%",
+      "essay100": true,
+      "hasMinScore": true,
+      "minScore": "인문·자연 국수영탐(1) 중 2개 합 6 이내 (자연은 과탐)",
+      "format": "총 10문항 (인문 국8+수2 / 자연 국2+수8, 계열별 80%:20% 반영)",
+      "duration": "90분",
+      "scope": "국어(국어, 문학, 독서), 수학(수학, 수학Ⅰ, 수학Ⅱ / 자연 미적분 포함)",
+      "competition2027": "131.57 : 1 (26,972명 지원 · 전국 2위)",
+      "isNew2027": false,
+      "isNew2028": false,
+      "changeNote2028": "2028학년도 논술 모집인원 +31명 확대 (205명 → 236명)",
+      "url": "https://admission.kookmin.ac.kr/helper/notice.php?ctype=view&s_key=&s_word=&category=all&page=&no=1063",
+      "competitionHistory": [
+        {
+          "year": "2026",
+          "rate": 128.47,
+          "quota": 226,
+          "applicants": 29034
+        },
+        {
+          "year": "2027",
+          "rate": 131.57,
+          "quota": 205,
+          "applicants": 26972
+        }
+      ],
+      "competitionNote": "전국 논술 경쟁률 2위 (2년 연속)",
+      "departments": [
+        {
+          "name": "경영학부 경영학전공",
+          "track": "인문",
+          "quota": 11,
+          "rate2027": 389.09,
+          "rate2026": 321.6
+        },
+        {
+          "name": "미디어·광고학부 미디어전공",
+          "track": "인문",
+          "quota": 2,
+          "rate2027": 361.5,
+          "rate2026": 298
+        },
+        {
+          "name": "행정학과",
+          "track": "인문",
+          "quota": 6,
+          "rate2027": 244.33,
+          "rate2026": 195.7
+        },
+        {
+          "name": "경제학과",
+          "track": "인문",
+          "quota": 2,
+          "rate2027": 239
+        },
+        {
+          "name": "교육학과",
+          "track": "인문",
+          "quota": 3,
+          "rate2027": 230.67,
+          "rate2026": 153.5
+        },
+        {
+          "name": "사회학과",
+          "track": "인문",
+          "quota": 3,
+          "rate2027": 225,
+          "rate2026": 159
+        },
+        {
+          "name": "법학부",
+          "track": "인문",
+          "quota": 20,
+          "rate2027": 223.3,
+          "rate2026": 188
+        },
+        {
+          "name": "정치외교학과",
+          "track": "인문",
+          "quota": 3,
+          "rate2027": 218.67,
+          "rate2026": 166.7
+        },
+        {
+          "name": "동아시아국제학부",
+          "track": "인문",
+          "quota": 4,
+          "rate2027": 207.25,
+          "rate2026": 143.5
+        },
+        {
+          "name": "러시아·유라시아학과",
+          "track": "인문",
+          "quota": 3,
+          "rate2027": 188.33,
+          "rate2026": 130
+        },
+        {
+          "name": "중어중문학과",
+          "track": "인문",
+          "quota": 2,
+          "rate2027": 187.5,
+          "rate2026": 140.5
+        },
+        {
+          "name": "한국어문학부 국어국문학전공",
+          "track": "인문",
+          "quota": 2,
+          "rate2027": 182,
+          "rate2026": 138.5
+        },
+        {
+          "name": "한국역사학과",
+          "track": "인문",
+          "quota": 2,
+          "rate2027": 179,
+          "rate2026": 145.8
+        },
+        {
+          "name": "융합바이오공학과",
+          "track": "자연",
+          "quota": 6,
+          "rate2027": 114,
+          "rate2026": 132.3
+        },
+        {
+          "name": "기계공학부",
+          "track": "자연",
+          "quota": 20,
+          "rate2027": 105.3,
+          "rate2026": 112.7
+        },
+        {
+          "name": "전자공학부 지능형반도체융합전자전공",
+          "track": "자연",
+          "quota": 9,
+          "rate2027": 95.44,
+          "rate2026": 93.7
+        },
+        {
+          "name": "건축학부",
+          "track": "자연",
+          "quota": 6,
+          "rate2027": 94,
+          "rate2026": 132.8
+        },
+        {
+          "name": "건설시스템공학부",
+          "track": "자연",
+          "quota": 10,
+          "rate2027": 77.7,
+          "rate2026": 84.4
+        },
+        {
+          "name": "자동차모빌리티대학",
+          "track": "자연",
+          "quota": 15,
+          "rate2027": 73.4,
+          "rate2026": 84.7
+        },
+        {
+          "name": "신소재공학부 전자화학재료전공",
+          "track": "자연",
+          "quota": 8,
+          "rate2027": 73,
+          "rate2026": 85.8
+        },
+        {
+          "name": "전자공학부 지능형ICT융합전공",
+          "track": "자연",
+          "quota": 6,
+          "rate2027": 72.17,
+          "rate2026": 80.7
+        },
+        {
+          "name": "소프트웨어학부",
+          "track": "자연",
+          "quota": 7,
+          "rate2027": 69.86,
+          "rate2026": 133.4
+        },
+        {
+          "name": "신소재공학부 에너지·모빌리티재료전공",
+          "track": "자연",
+          "quota": 8,
+          "rate2027": 69.5,
+          "rate2026": 81.3
+        },
+        {
+          "name": "제약공학과",
+          "track": "자연",
+          "quota": 2,
+          "rate2027": 68
+        },
+        {
+          "name": "바이오소재융합공학과",
+          "track": "자연",
+          "quota": 3,
+          "rate2027": 66.67,
+          "rate2026": 81.3
+        },
+        {
+          "name": "AI빅데이터융합경영학과",
+          "track": "자연",
+          "quota": 3,
+          "rate2027": 66,
+          "rate2026": 79.7
+        },
+        {
+          "name": "정보보안암호수학과",
+          "track": "자연",
+          "quota": 10,
+          "rate2027": 65.6,
+          "rate2026": 89.1
+        },
+        {
+          "name": "식품영양학과",
+          "track": "자연",
+          "quota": 2,
+          "rate2027": 64.5,
+          "rate2026": 99.7
+        },
+        {
+          "name": "전자공학부 모빌리티전력전자융합전공",
+          "track": "자연",
+          "quota": 5,
+          "rate2027": 63.2,
+          "rate2026": 72.8
+        },
+        {
+          "name": "인공지능학부",
+          "track": "자연",
+          "quota": 3,
+          "rate2027": 62.67,
+          "rate2026": 96.3
+        },
+        {
+          "name": "산림기후환경학과",
+          "track": "자연",
+          "quota": 3,
+          "rate2027": 60.33,
+          "rate2026": 77.7
+        },
+        {
+          "name": "미래모빌리티학과",
+          "track": "자연",
+          "quota": 5,
+          "rate2027": 59,
+          "rate2026": 74.8
+        },
+        {
+          "name": "에너지반도체화학공학과",
+          "track": "자연",
+          "quota": 3,
+          "rate2027": 55.67,
+          "rate2026": 75.3
+        },
+        {
+          "name": "양자융합공학과",
+          "track": "자연",
+          "quota": 5,
+          "rate2027": 55.2,
+          "rate2026": 76
+        },
+        {
+          "name": "경영정보학부",
+          "track": "자연",
+          "quota": 2,
+          "rate2027": 54,
+          "rate2026": 78
+        },
+        {
+          "name": "바이오의과학과",
+          "track": "자연",
+          "quota": 1,
+          "rate2027": 54,
+          "rate2026": 114.3
+        }
+      ],
+      "deptSourceLabel": "국민대 2027·2026 최종경쟁률 (전 36개 모집단위)",
+      "deptSourceUrl": "https://www.jinhak.com/jh/high3/univ-entrance-info/ipsi-analysis/ipsi-strategy/100000789"
+    },
+    {
+      "id": "catholic",
+      "name": "가톨릭대학교",
+      "shortName": "가톨릭대",
+      "years": [
+        "2028"
+      ],
+      "examDate": "2027-10-15",
+      "examDatesAll": [],
+      "examDateDisplay": "2027년 5월 수시요강 확정 예정 (기존 10월 수능 전 시행)",
+      "timing": "수능 전",
+      "quota2027": 0,
+      "quota2028": 131,
+      "quotaNote": "2028 약술형 신규 전환 (의예21·약학6·간호18 제외 131명)",
+      "method": "논술 100%",
+      "essay100": true,
+      "hasMinScore": false,
+      "minScore": "없음 (약술형 모집단위 기준, 의·약·간호 별도)",
+      "format": "총 12문항 (인문사회 국10+수2 / 자연공학 국2+수10)",
+      "duration": "90분",
+      "scope": "국어·수학 고교 교육과정 (세부 범위 모의논술·요강 공개 예정)",
+      "competition2027": null,
+      "isNew2027": false,
+      "isNew2028": true,
+      "changeNote2028": "2028학년도 기존 논술 → 약술형 논술 131명 신규 전환 확정",
+      "url": "https://www.catholic.ac.kr/",
+      "competitionHistory": [
+        {
+          "year": "2026",
+          "rate": 43.6,
+          "quota": 177,
+          "applicants": 7717
+        },
+        {
+          "year": "2027",
+          "rate": 54.66,
+          "quota": 176,
+          "applicants": 9620
+        }
+      ],
+      "competitionNote": "기존 논술전형 기준 (2028 약술형 전환)",
+      "departments": [],
+      "deptSourceLabel": "",
+      "deptSourceUrl": ""
+    },
+    {
+      "id": "hansung",
+      "name": "한성대학교",
+      "shortName": "한성대",
+      "years": [
+        "2028"
+      ],
+      "examDate": "2027-11-25",
+      "examDatesAll": [],
+      "examDateDisplay": "2027년 5월 수시요강 확정 예정",
+      "timing": "수능 후",
+      "quota2027": 0,
+      "quota2028": 99,
+      "quotaNote": "2028 약술형 논술전형 신설 (IT공과39·상상력20·사회22·인문18)",
+      "method": "논술 80% + 교과 20%",
+      "essay100": false,
+      "hasMinScore": false,
+      "minScore": "없음",
+      "format": "약술형 논술 신설 확정 (세부 문항·시간 수시요강 공개 예정)",
+      "duration": "요강 공개 예정",
+      "scope": "세부 출제과목 및 범위 2027년 5월 수시요강·모의논술 확인",
+      "competition2027": null,
+      "isNew2027": false,
+      "isNew2028": true,
+      "changeNote2028": "2028학년도 약술형 논술전형 99명 신규 신설 확정",
+      "url": "https://enter.hansung.ac.kr/",
+      "competitionHistory": [],
+      "competitionNote": "2028학년도 논술전형 신규 신설",
+      "departments": [],
+      "deptSourceLabel": "",
+      "deptSourceUrl": ""
+    },
+    {
+      "id": "inha",
+      "name": "인하대학교",
+      "shortName": "인하대",
+      "years": [
+        "2028"
+      ],
+      "examDate": "2027-12-04",
+      "examDatesAll": [],
+      "examDateDisplay": "2027년 5월 수시요강 확정 예정 (기존 12월 초 시행)",
+      "timing": "수능 후",
+      "quota2027": 0,
+      "quota2028": 449,
+      "quotaNote": "2028 논·서술형(약술형 유력) 전환 예고 (의예 포함 449명)",
+      "method": "논술 90% + 교과 10%",
+      "essay100": false,
+      "hasMinScore": true,
+      "minScore": "의예 제외: 국수영탐(통합사회/과학 중 1) 2개 합 6 이내 신설",
+      "format": "논·서술형(약술형 유력) 전환 예고 (세부 문항 모의논술 공개 예정)",
+      "duration": "요강 공개 예정",
+      "scope": "고교 교육과정 충실 출제 예고 (세부 범위 모의논술·요강 확인)",
+      "competition2027": null,
+      "isNew2027": false,
+      "isNew2028": true,
+      "changeNote2028": "2028학년도 논술 비중 80%→90% 확대, 일반 2합6 최저 신설, 논·서술형 전환 예고",
+      "url": "https://admission.inha.ac.kr/",
+      "competitionHistory": [
+        {
+          "year": "2026",
+          "rate": 29.24,
+          "quota": 457,
+          "applicants": 13361
+        },
+        {
+          "year": "2027",
+          "rate": 36.83,
+          "quota": 457,
+          "applicants": 16830
+        }
+      ],
+      "competitionNote": "기존 논술전형 기준 (2028 논·서술형 전환 예고)",
+      "departments": [],
+      "deptSourceLabel": "",
+      "deptSourceUrl": ""
+    }
+  ],
+  "notices": [
+    {
+      "id": "sim-2029-preview",
+      "date": "2026-11-26",
+      "category": "공지",
+      "title": "[자동 점검 완료] 2027·2028학년도 16개교 일정·신규 합류 데이터 최신 상태 확인",
+      "body": "자동 점검 결과 2027학년도 13개교 확정 일정 및 2028학년도 3개교(가톨릭대·한성대·인하대) 신규 합류 정보가 모두 반영되어 있습니다. 다음 대규모 자동 갱신 시점은 2027년 4월(2029 시행계획) 및 5월(2028 수시모집요강)입니다.",
+      "sourceUrl": "https://www.veritas-a.com/news/articleView.html?idxno=634865",
+      "read": true
+    },
+    {
+      "id": "n-20261110",
+      "date": "2026-11-10",
+      "category": "신규 대학",
+      "title": "[2028학년도 자동 반영] 가톨릭대·한성대·인하대 3개교 약술형 논술 합류 (총 16개교)",
+      "body": "2028학년도 대입전형 시행계획 분석 결과 가톨릭대(131명 전환, 논술100%, 최저없음), 한성대(99명 신설, 논술80+교과20, 최저없음), 인하대(449명 논·서술형 전환 예고, 논술90%, 의예 제외 2합6 신설)가 신규 합류하여 약술형 실시 대학이 16개교로 확대됩니다.",
+      "sourceUrl": "https://www.veritas-a.com/news/articleView.html?idxno=634865",
+      "read": true
+    },
+    {
+      "id": "n-20261103",
+      "date": "2026-11-03",
+      "category": "전형 개편",
+      "title": "[2028학년도 증원 예고] 서경대(+40명)·국민대(+31명)·한신대(+22명) 모집인원 확대",
+      "body": "2027학년도 약술형 논술 13개교 합산 경쟁률이 34.54:1(국민대 131.57:1 전국 2위)로 역대 최고치를 기록한 가운데, 2028학년도에는 서경대·국민대·한신대가 논술 선발 규모를 확대합니다.",
+      "sourceUrl": "https://www.veritas-a.com/news/articleView.html?idxno=634865",
+      "read": true
+    },
+    {
+      "id": "n-20260715",
+      "date": "2026-07-15",
+      "category": "일정 변경",
+      "title": "[2027학년도 일정 주의] 서경대 11/1(일) 이동 및 수능 후 주요 중복 시험일 안내",
+      "body": "전년도 9월 말에 치르던 서경대가 2027학년도에는 11월 1일(일)로 이동했습니다. 수능(11/19) 이후에는 11/22(수원대 인문·한국공학대), 11/28(강남대·동덕여대), 11/29(신한대·가천대 의약학), 12/5(한신대·국민대 인문) 날짜가 겹치므로 지원 조합 확인이 필요합니다.",
+      "sourceUrl": "https://mdsisite.tistory.com/2027",
+      "read": true
+    },
+    {
+      "id": "n-20260625",
+      "date": "2026-06-25",
+      "category": "전형 개편",
+      "title": "[2027학년도 주요 변경] 동덕여대 약술형 첫 전환 · 가천대 한의예/약학 신설 · 서경대 논술100%",
+      "body": "2027학년도에는 동덕여대(266명)가 약술형으로 전면 개편하고, 가천대(1,036명)가 한의예·약학 논술을 신설했습니다. 서경대는 교과 반영을 폐지해 논술100%로 전환했으며, 신한대는 전 계열 공통 14문항으로 개편했습니다.",
+      "sourceUrl": "https://www.veritas-a.com/news/articleView.html?idxno=616626",
+      "read": true
+    }
+  ]
+}
