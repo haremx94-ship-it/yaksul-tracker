@@ -1,1 +1,43 @@
+name: Update Yaksul Data
 
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 0 * * *'
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: |
+          if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
+
+      - name: Run sync script
+        run: |
+          if [ -f scripts/sync_yaksul.py ]; then
+            python scripts/sync_yaksul.py
+          elif [ -f sync_yaksul.py ]; then
+            python sync_yaksul.py
+          else
+            echo "sync_yaksul.py 파일을 찾을 수 없습니다."
+            exit 1
+          fi
+
+      - name: Commit and push if changed
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          git add .
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Auto update yaksul data" && git push)
